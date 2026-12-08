@@ -1,0 +1,50 @@
+/* 1. Configuração de reset (Zera Margem, espaçamento, borda) */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    /* border: solid red 1px */;
+}
+
+    body{
+        color: #263138;
+        padding-top: 70px; /* Espaçamento superio da pagina */
+
+        font-family: 'Montserrat', sans-serif;
+        width: 100%;
+        font-size: 20px;
+}
+
+/* Configurações do MENU - cabeçalho*/
+.menu{
+    background-color: #ff9b6c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+
+    padding: 24px 80px;
+    width: 100vw;
+
+}
+/* Menu de navegação */
+.nav-menu ul{
+    display: flex;
+    list-style: none;
+    gap: 32px;
+
+}
+.nav-menu a{
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s; /* Efeito de Transição de cor */
+}
+.nav-menu a:hover{
+    color: #fc3b21
+}
